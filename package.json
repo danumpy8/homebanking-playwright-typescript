@@ -1,0 +1,28 @@
+{
+  "name": "homebanking-playwright-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "pretest": "node -e \"fs.rmSync('allure-results', { recursive: true, force: true })\"",
+    "test": "cucumber-js",
+    "typecheck": "tsc",
+    "report": "allure generate allure-results --output allure-report",
+    "report:open": "allure open allure-report",
+    "browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "allure": "^3.34.1",
+    "allure-cucumberjs": "^3.17.0",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "semver": "^7.8.6"
+  }
+}
